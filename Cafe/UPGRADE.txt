@@ -1,0 +1,21 @@
+YOKOSO CAFE POS - UPGRADE INSTRUCTIONS
+======================================
+
+Before using the new features, run the database upgrade ONCE:
+
+1. Open your browser and visit: http://localhost/Cafe/api/run_upgrade.php
+
+   (Adjust the URL if your project path is different, e.g. http://localhost/cafe/api/run_upgrade.php)
+
+2. You should see: {"success":true,"results":[...]}
+
+3. After that, all new features will work:
+   - Payment method (Cash, GCash, Card)
+   - Place order with receipt
+   - Inventory management & stock tracking
+   - Order queue (Pending → Preparing → Ready → Completed)
+   - Available/Out of stock drinks
+   - Forgot password
+
+If you get database errors, you may need to run the SQL manually in phpMyAdmin.
+See database/upgrade.sql for the SQL statements.
